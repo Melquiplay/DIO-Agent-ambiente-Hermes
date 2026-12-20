@@ -1,5 +1,8 @@
 # DIO Agent — Especialização em AppSec Defensivo
 
+> Projeto desenvolvido como especialização do repositório base **[digitalinnovationone/dio-agent](https://github.com)** durante o desafio de Cibersegurança e Agentes de IA da [DIO](https://dio.me).
+
+
 O **DIO Agent** é um agente de IA com vasto conhecimento sobre a plataforma e os cursos da [DIO](https://dio.me), tirando dúvidas, acompanhando o desempenho dos alunos, ajudando a destravar desafios e explicando conceitos com eficiência — funcionando como um mentor particular capaz de criar planos de estudo personalizados de acordo com os objetivos e a disponibilidade de cada estudante.
 
 Enquanto o agente atua como o mentor, o **Harness** é o ambiente onde ele é executado e interage com o usuário. Para este projeto, o harness utilizado foi o **Google Antigravity**.
