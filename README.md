@@ -1,23 +1,50 @@
-# GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades
+# DIO Agent — Especialização em AppSec Defensivo
 
-Registro do uso do *DIO Agent* integrado ao ambiente *Hermes*, explorando as capacidades nativas do agente para apoiar análises e revisões em cibersegurança de forma estruturada.
+O **DIO Agent** é um agente de IA com vasto conhecimento sobre a plataforma e os cursos da [DIO](https://dio.me), tirando dúvidas, acompanhando o desempenho dos alunos, ajudando a destravar desafios e explicando conceitos com eficiência — funcionando como um mentor particular capaz de criar planos de estudo personalizados de acordo com os objetivos e a disponibilidade de cada estudante.
 
-## Objetivo da Entrega
-Documentar a preparação do ambiente local e a experiência de uso do agente como ferramenta de apoio técnico, priorizando uma abordagem defensiva, didática e voltada para a compreensão de riscos antes de qualquer tomada de decisão.
+Enquanto o agente atua como o mentor, o **Harness** é o ambiente onde ele é executado e interage com o usuário. Para este projeto, o harness utilizado foi o **Google Antigravity**.
 
-## Preparação do Ambiente
-- Instalação e configuração do *Hermes* em ambiente local para servir como base de execução.
-- Configuração do *DIO Agent* utilizando o repositório base do desafio.
-- Organização do fluxo de trabalho diretamente pelo terminal, permitindo interagir com o agente de maneira prática e rápida durante os estudos.
+---
 
-## Experiência e Utilidade das Habilidades Nativas
-Mesmo utilizando a estrutura padrão e as habilidades já presentes no agente, a ferramenta se mostrou muito útil no dia a dia de laboratório:
-- *Apoio à análise crítica:* facilita a revisão de códigos, configurações e cenários de estudo, ajudando a enxergar pontos de atenção que poderiam passar despercebidos em uma leitura rápida.
-- *Postura defensiva e estruturada:* contribui para raciocinar sobre impacto, risco e boas práticas de mitigação, em vez de focar apenas em respostas diretas ou comandos isolados.
-- *Agilidade nos estudos:* funciona como um copiloto técnico para tirar dúvidas, validar hipóteses e reforçar conceitos de segurança da informação de forma interativa.
+## Objetivo da Especialização
 
-## Aprendizados do Desafio
-A principal lição dessa etapa foi perceber como um agente bem estruturado já entrega bastante valor mesmo em sua configuração base. Além de economizar tempo na organização do raciocínio, o uso do DIO Agent no Hermes ajuda a manter uma disciplina maior na análise de problemas de segurança, incentivando a verificação de contexto e a aplicação de boas práticas defensivas.
+Neste desafio, evoluí o DIO Agent para atuar como um **mentor de cibersegurança defensiva e AppSec**. Em vez de entregar comandos prontos ou correções imediatas, o agente investiga o contexto do ambiente por meio de perguntas estratégicas, avalia **impacto (com base na tríade CID), probabilidade e severidade**, e só então orienta a remediação de forma segura e educativa.
 
-## Próximos Passos (Evolução Futura)
-Como continuidade para os estudos, a ideia é expandir gradualmente o uso do agente em novos cenários de laboratório e, quando houver necessidade de fluxos mais específicos, criar especializações adicionais para tarefas recorrentes de revisão e documentação.
+### Melhoria Implementada
+- **Matriz Padronizada de Risco:** Após mapear o cenário com o usuário, o agente sempre classifica **Impacto (Confidencialidade, Integridade e Disponibilidade)**, **Probabilidade** e **Severidade geral** antes de propor qualquer medida de correção ou *hardening*.
+
+---
+
+## Como Eu Executei o Passo a Passo
+
+1. **Preparação do ambiente:** Iniciei instalando o **Google Antigravity** como meu harness e efetuei o download do repositório base do **DIO Agent** na versão ZIP.
+2. **Fluxo de trabalho híbrido:** Abri a pasta do projeto no Antigravity para conversar com o agente e utilizei o **VS Code** em paralelo para visualizar, criar e editar os arquivos de código e configuração.
+3. **Teste com código vulnerável:** Criei o arquivo `app.py` com uma função de login em SQLite vulnerável a SQL Injection (concatenando diretamente as entradas do usuário) e solicitei uma análise completa como especialista em AppSec.
+4. **Correção e revalidação:** Substituí a consulta por uma *query parametrizada* (`?`) e pedi uma nova varredura ao agente para confirmar a mitigação da falha.
+5. **Ensino da nova habilidade:** Estruturei os arquivos da skill defensiva, a base de conhecimento, o ajuste de persona e o registro na tabela do `AGENTS.md`.
+6. **Validação de comportamento:** Iniciei uma nova conversa no Antigravity simulando um servidor Ubuntu de laboratório exposto na internet para confirmar que o agente prioriza perguntas de contexto antes de sugerir qualquer comando.
+
+---
+
+## Arquivos Criados e Alterados
+
+- `skills/appsec-defensivo/SKILL.md` — Roteiro defensivo obrigatório que impede respostas prontas e exige triagem de contexto e matriz de risco.
+- `skills/appsec-defensivo/README.md` — Documentação explicativa da habilidade para consulta humana.
+- `agent/knowledge/appsec-defensivo.md` — Base de conhecimento com os conceitos de **vulnerabilidade, ameaça, risco**, **tríade CID** e boas práticas defensivas.
+- `agent/persona.md` — Ajuste na postura do agente para atuar como um mentor cauteloso e investigativo em cenários de segurança.
+- `AGENTS.md` — Registro da skill `appsec-defensivo` na tabela principal e diretrizes de acionamento.
+- `app.py` — Código de laboratório em Python/SQLite utilizado nos testes de detecção e mitigação de SQL Injection.
+
+---
+
+## Evidências do Desenvolvimento e Testes
+
+Todos os prints documentando cada etapa do desafio — desde a análise e mitigação do SQL Injection no `app.py` até a criação da skill, base de conhecimento e validação do comportamento defensivo — estão organizados na pasta de imagens deste repositório:
+
+-  **[pasta de prints e evidências](./images)**
+
+### Destaque: Validação do Comportamento Defensivo
+No teste final com um servidor Ubuntu exposto, o agente aplicou a skill `appsec-defensivo` e priorizou perguntas de contexto antes de sugerir qualquer comando:
+
+![Teste Servidor Ubuntu](./images/analisando_resposta_sobre_servidor.png)
+
